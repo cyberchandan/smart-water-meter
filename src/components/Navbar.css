@@ -1,0 +1,106 @@
+.navbar {
+    height: 60px;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    padding: 0 24px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .navbar-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+  }
+  
+  .navbar-title .black {
+    color: #000;
+  }
+  
+  .navbar-title .orange {
+    color: #ff9800;
+  }
+  
+  .navbar-user {
+    text-align: right;
+  }
+  
+  .navbar-user .name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .navbar-user .role {
+    font-size: 12px;
+    color: #777;
+  }
+  
+  .status-active {
+    color: #2e7d32;   /* green */
+    font-weight: 700; /* bold */
+  }
+  /* sidebar fixing */
+  .sidebar {
+    width: 230px;
+    background: #ffffff;
+    border-right: 1px solid #eee;
+  
+    position: fixed;        /* FIXED sidebar */
+    top: 0;
+    left: 0;
+    bottom: 0;              /* FULL HEIGHT */
+  
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* LOGO */
+  .logo {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px;
+  }
+  
+  /* MENU ITEMS */
+  .menu-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    color: #333;
+  }
+  
+  .menu-item:hover {
+    background: #f5f5f5;
+  }
+  
+  .menu-item.active {
+    background: #ffe6cc;
+    color: #ff8800;
+    font-weight: 600;
+  }
+  
+  /* LOGOUT FIXED AT BOTTOM */
+  .logout {
+    margin-top: auto;     /* MAGIC LINE */
+    padding: 15px 20px;
+    color: red;
+    font-weight: 600;
+    cursor: pointer;
+    border-top: 1px solid #eee;
+  }
+  
+  /* height consistency */
+  .navbar {
+    height: 60px;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+    padding: 0 30px;
+  }
+  

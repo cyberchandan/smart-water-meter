@@ -1,0 +1,738 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6f8;
+}
+
+.app {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #fff;
+  height: 100vh;
+  padding: 20px;
+}
+
+.logo {
+  margin-bottom: 30px;
+}
+
+.menu-item {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.menu-item.active {
+  background: #ffe6cc;
+  color: #ff8c00;
+}
+
+.logout {
+  margin-top: 40px;
+  color: red;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+.user-card {
+  background: linear-gradient(90deg, #ff8c00, #ffb347);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 15px;
+}
+
+.avatar {
+  background: white;
+  color: black;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badges span {
+  background: rgba(255,255,255,0.2);
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-right: 6px;
+  font-size: 12px;
+}
+
+.chart-box {
+  background: #fff;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.line-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 200px;
+}
+
+.line-bar {
+  width: 18px;
+  background: #4a90e2;
+  border-radius: 4px;
+}
+/* 2nd time  */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.stat-card.highlight {
+  background: linear-gradient(90deg, #ff8c00, #ffb347);
+  color: white;
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  height: 220px;
+}
+
+.bar {
+  width: 30px;
+  background: #4a90e2;
+  border-radius: 6px;
+}
+/* 3rd css */
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.payment-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.pay-btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #ff8c00;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.table-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.paid {
+  color: green;
+  font-weight: bold;
+}
+
+/* profile css */
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.edit-btn {
+  padding: 8px 14px;
+  background: #ff8c00;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.profile-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: #eee;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.profile-info input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.cancel-btn {
+  margin-left: 10px;
+  padding: 8px 14px;
+  background: #ccc;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* report issues css */
+.report-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 25px;
+}
+
+.issue-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.issue-form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.issue-form input,
+.issue-form select,
+.issue-form textarea {
+  margin-top: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.issue-form textarea {
+  min-height: 80px;
+}
+
+.submit-btn {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ff8c00;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.help-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.ticket-list {
+  list-style: none;
+  padding: 0;
+}
+
+.ticket-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+/* today 1 feb css */
+.map-box {
+  margin-top: 10px;
+  height: 100px;
+  background: #e0e0e0;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-size: 14px;
+}
+/* 2nd code feb dashboards ui */
+/* ===== DASHBOARD PAGE ===== */
+.dashboard-page {
+  padding: 24px;
+  background: #f6f7f9;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* ===== USER CARD ===== */
+.user-card {
+  background: linear-gradient(90deg, #ff9800, #ffb74d);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.user-card h3 {
+  margin: 0;
+}
+
+.user-card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+/* ===== DASHBOARD GRID ===== */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* LEFT PANEL */
+.left-panel .card {
+  height: 100%;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== CARD COMMON ===== */
+.card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* ===== MAP BOX ===== */
+.map-box {
+  margin-top: 12px;
+  height: 140px;
+  background: #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===== WATER QUALITY ===== */
+.card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* 3rd feb css */
+.page {
+  padding: 20px;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* MAIN GRID */
+.dashboard-main {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* LEFT BIG CHART */
+.dashboard-left {
+  flex: 2;
+}
+
+/* RIGHT SIDE STACK */
+.dashboard-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CARD BASE STYLE */
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* css today layout dashbords griding  */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.quality-info p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* navbar css */
+/* TOP NAVBAR */
+.top-navbar {
+  height: 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.app-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff9800;
+}
+
+.nav-right {
+  text-align: right;
+}
+
+.owner-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.owner-category {
+  font-size: 12px;
+  color: #777;
+}
+
+/* layout fixing  */
+/* MAIN APP LAYOUT */
+.app {
+  display: flex;
+  min-height: 100vh;   /* FULL SCREEN HEIGHT */
+  background: #f5f6f8;
+}
+
+/* RIGHT CONTENT */
+.content {
+  flex: 1;
+  padding: 20px 30px;
+  overflow-y: auto;
+}
+
+/* side bar */
+.content {
+  margin-left: 230px;   /* SAME AS SIDEBAR WIDTH */
+}
+/* water usages hover  */
+/* GRID */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 20px 0;
+}
+
+/* CARD BASE */
+.stat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+/* 🔥 HOVER EFFECT */
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* ORANGE HIGHLIGHT */
+.stat-card.highlight {
+  background: linear-gradient(135deg, #ff9800, #ffb347);
+  color: #fff;
+}
+
+/* 🔥 HOVER FOR HIGHLIGHT CARD */
+.stat-card.highlight:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 18px 35px rgba(255, 152, 0, 0.55);
+}
+
+/* TEXT */
+.stat-card p {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.stat-card h3 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* bill & paymemts hover  */
+/* Bills summary cards */
+.bill-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.bill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+}
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.payment-table th,
+.payment-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+/* Row hover */
+.payment-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.payment-table tbody tr:hover {
+  background: #fff7ec;
+}
+.status-paid {
+  color: green;
+  font-weight: bold;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.page-subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.chart-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.toggle button {
+  border: none;
+  background: #f1f1f1;
+  padding: 6px 14px;
+  margin-left: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.toggle button.active {
+  background: #ff9800;
+  color: white;
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  height: 220px;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.bar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 32px;
+}
+
+.bar {
+  width: 100%;
+  background: #4e8df5;
+  border-radius: 6px 6px 0 0;
+  transition: 0.3s;
+}
+
+.bar-item span {
+  margin-top: 6px;
+  font-size: 12px;
+}
+/* auth css */
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f6f8;
+}
+
+.auth-card {
+  width: 320px;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+}
+
+.auth-card input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+}
+
+.auth-card button {
+  width: 100%;
+  background: orange;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.switch span {
+  color: orange;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f2f2f2;
+  margin-bottom: 8px;
+}
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.user-avatar img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info h3 {
+  margin: 0;
+}
+
+.user-info p {
+  margin: 4px 0;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* 🔥 YAHI MAIN FIX HAI */
+.user-tags {
+  display: flex;
+  align-items: center;
+  gap: 8px;              /* spacing between meter & status */
+  flex-wrap: wrap;       /* chhoti screen me neeche aa sake */
+}
+
+.user-tags span {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  white-space: nowrap;   /* text todne se bachata */
+}
